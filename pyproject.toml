@@ -1,0 +1,18 @@
+[project]
+name = "mcp-server-boilerplate"
+version = "1.0.0"
+description = "Simple MCP server boilerplate with HTTP transport and Bearer authentication"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.14.2,<3.0.0",
+    "requests>=2.32.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
